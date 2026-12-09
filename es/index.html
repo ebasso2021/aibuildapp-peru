@@ -389,7 +389,7 @@
         </div>
         <div style="display:flex; flex-direction:column; gap:10px;">
           <span style="font-size:13px; font-weight:700; color:#7C8798; text-transform:uppercase; letter-spacing:0.06em;">Contacto</span>
-          <a class="nav-link" href="mailto:info@aibuildapp.net.pe" style="color:#B9C2D6;">info@aibuildapp.net.pe</a>
+          <a class="nav-link" href="mailto:info@aibuildapp.net" style="color:#B9C2D6;">info@aibuildapp.net</a>
         </div>
       </div>
     </div>
@@ -464,7 +464,7 @@ document.getElementById('bookingFormEs').addEventListener('submit', function (e)
   };
   if (f._honey && f._honey.value) { payload._honey = f._honey.value; }
 
-  fetch('https://formsubmit.co/ajax/eleebasso_2003@yahoo.com', {
+  fetch('https://formsubmit.co/ajax/info@aibuildapp.net', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
     body: JSON.stringify(payload)
@@ -483,7 +483,7 @@ document.getElementById('bookingFormEs').addEventListener('submit', function (e)
     .catch(function () {
       btn.disabled = false;
       btn.textContent = originalBtnText;
-      status.innerHTML = 'Algo salió mal — escríbenos directamente a <a href="mailto:eleebasso_2003@yahoo.com" style="color:#F5F7FB; text-decoration:underline;">eleebasso_2003@yahoo.com</a>.';
+      status.innerHTML = 'Algo salió mal — escríbenos directamente a <a href="mailto:info@aibuildapp.net" style="color:#F5F7FB; text-decoration:underline;">info@aibuildapp.net</a>.';
       status.style.color = '#F0A5A5';
     });
 });
@@ -532,10 +532,10 @@ document.getElementById('bookingFormEs').addEventListener('submit', function (e)
     if (/(automat|proceso|flujo)/.test(t)) return 'Identificamos los pasos manuales de tu negocio y los automatizamos — desde flujos internos hasta operaciones de cara al cliente.';
     if (/(redise|sitio|app|reconstru)/.test(t)) return 'Creamos sitios web nuevos o reconstruimos el que ya tienes — y podemos integrar un agente de IA como yo, entrenado en tu negocio, para que responda al instante a los visitantes, de día o de noche.';
     if (/(precio|costo|presupuesto|cuánto|cuanto)/.test(t)) return 'El precio depende del alcance, así que el mejor siguiente paso es una consulta gratuita — revisamos qué tienes y qué necesitas.';
-    if (/(reserva|consulta|contacto|correo|hablar|llamar)/.test(t)) return 'Puedes completar el formulario justo arriba de este chat, o escribir directamente a info@aibuildapp.net.pe.';
+    if (/(reserva|consulta|contacto|correo|hablar|llamar)/.test(t)) return 'Puedes completar el formulario justo arriba de este chat, o escribir directamente a info@aibuildapp.net.';
     if (/(gracias)/.test(t)) return '¡De nada! ¿Hay algo más en lo que pueda ayudarte?';
     if (/\b(hola|buenas)\b/.test(t)) return '¡Hola! ¿Qué te gustaría saber — consultoría de sistemas, soporte técnico o IA?';
-    return 'Soy Edward, un asistente simple integrado en esta página, así que puede que no capte todo. Para algo específico, el formulario de consulta gratuita más arriba o info@aibuildapp.net.pe te pondrá en contacto directo con el equipo.';
+    return 'Soy Edward, un asistente simple integrado en esta página, así que puede que no capte todo. Para algo específico, el formulario de consulta gratuita más arriba o info@aibuildapp.net te pondrá en contacto directo con el equipo.';
   }
 
   function toggle() {
